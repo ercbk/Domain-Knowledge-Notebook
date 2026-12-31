@@ -21,6 +21,7 @@
 - Misc
   - Stats like "yards per rush" can be less informative based on how many games that include garbage time a team has.
     - e.g. Georgia may be ranked lower in rushing yards per play than Ohio State but Ohio State's numbers might be inflated because they played a weak schedule and blew out more teams than Georgia.
+  - Neutral Situations: Between 10% and 90% win probability, the final two minutes of each half not included in the data ([source](https://x.com/schwartzsteins/status/2138138356085309673))
   - Clavio doesn't like PFF grades for TEs and WRs as he feels they don't capture enough to be informative.
   - FEI ratings are normally distributed, and one standard deviation is approximately 0.6 on the FEI rating scale, calibrated to equate to a scoring advantage or disadvantage on a neutral field of 0.6 points per possession. ([source](https://bcftoys.com/whiteboard/outliers))
   - In terms of the FEI ranking scale (end-of-season FEI), and now with nearly 140 FBS teams: ([source](https://bcftoys.com/whiteboard/outliers))
@@ -104,6 +105,9 @@
         - Doesn't include the quarterback's rushing ability nor consider sacks in the equation
         - Doesn’t *truly* grasp an interception's impact because it’s just counted as a regular incompletion with a negative CPOE
       - This gives QBs credit for unexpected completions and penalizes them for unexpected incompletions.
+      - CPOE relies on receivers bringing the pass in, rewarding quarterbacks for receivers who make unlikely, contested catches
+  - **ADOT** - Average Depth of Target
+    - A low ADOT is often used by detractors as an indictment of a quarterback, but it's actually a descriptor of style — both of the quarterback’s decision making and the structure of the passing offense itself. ([source](https://x.com/benlinsey_/status/2138349314749432197))
 - [Offensive Line]{.underline}
   - **HIT** - Hits on the QB
   - **QBH** - Hurries where a QB is forced to throw early or scramble

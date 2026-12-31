@@ -2,8 +2,22 @@
 
 ## Misc {#sec-spbet-misc .unnumbered}
 
+- Resources
+  - [PROBLINE Free Betting Calculators](https://probline.dev/tools)
+    - Odds calculator - What a bet pays, in American, decimal and fractional odds.
+    - Parlay calculator - What a parlay pays and how often it should hit.
+    - Hedge calculator - How much to bet on the other side. Finds arbitrage too.
+    - Round robin calculator - How many parlays, what they cost and what comes back.
+    - Kalshi calculator - A Kalshi price in American odds, and what it pays after fees.
+    - Expected value calculator - Is a bet worth it at your win chance? Break-even and EV.
+    - No-vig calculator - Remove the sportsbook margin to get the fair price.
+    - Profit boost calculator - Is that profit boost or odds boost worth taking?
+    - Best Line Finder - Every sportsbook's price on a game, side by side.
+    - Pick'em Leg Checker - A PrizePicks or Underdog leg's fair chance vs. what the slip needs.
+    - Player props - Recent games and the best price for every posted player prop.
 - BetCris, Bookmaker, and Pinnacle are market makers. Best to use their closing lines.
   - Also, if at any time you find a line better at Bookmaker or another site than is offered at Pinnacle you might have a smart bet. The next step would be to return to this page and calculate Pinnacle's No-Vig price. If the odds you're getting are better than Pinnacle's no-vig price chances are you have a +EV (positive expected value) wager.
+- A model needs to win \>52.4% of its games against the spread (ATS) in order to beat the VIG ([source](https://x.com/PDawg206/status/2132709555759186291))
 - A move from -110 to -120 raises the break-even point from 52.38% to 54.55% (i.e Fair Value Odds but given as implied probabilities here)
 - Steps to avoid getting picked off by bookmakers
   - These are actions that sharp bettors take that bookmakers used to help identify them.
@@ -19,7 +33,6 @@
   - Sharps tend to bet straight bets only
     - Solution: Mix in some parlays in positive expected value situations
   - Sharps tend to get good Closing Line Value (CLV)
-  - A model needs to win \>52.4% of its games against the spread (ATS) in order to beat the VIG ([source](https://x.com/PDawg206/status/2132709555759186291))
 
 ## Terms {#sec-spbet-terms .unnumbered}
 
@@ -176,7 +189,7 @@
 
   - Parlay betting strategy
 
-  - Probably won't reach the dexponential returns of a parlay, but it's a solid workhorse than can help bettors reduce the substantial variance inherent in parlay betting while still keeping them alive in the hunt for a more significant payday.
+  - Probably won't reach the exponential returns of a parlay, but it's a solid workhorse that can help bettors reduce the substantial variance inherent in parlay betting while still keeping them alive in the hunt for a more significant payday.
 
     - Variance in Parlay Betting
       - Parlays are hard to hit. In a five-leg parlay, there are 31 ways to lose and only one way to win.
